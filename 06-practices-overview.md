@@ -37,6 +37,8 @@ Learning Outcome 6 carries **7 exam marks**: 5 for recalling the purpose of 15 p
 
 ITIL 4 groups 34 practices into three categories:
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart TD
     subgraph P["34 ITIL 4 Practices"]
@@ -45,6 +47,9 @@ flowchart TD
         T["💻 Technical Management\nPractices (3)\nAdapted from technology management"]
     end
 ```
+
+<figcaption>The 34 ITIL 4 practices fall into 14 general management, 17 service management and 3 technical management practices.</figcaption>
+</figure>
 
 ---
 
@@ -179,7 +184,10 @@ flowchart TD
 
 ## LO6 Practice Memory Map
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#4a044e', 'primaryTextColor': '#ffffff', 'cScale0': '#a21caf', 'cScale1': '#6b21a8', 'cScale2': '#86198f', 'cScale3': '#7e22ce', 'cScale4': '#701a75', 'cScale5': '#581c87', 'cScale6': '#a21caf', 'cScale7': '#6b21a8', 'cScale8': '#86198f', 'cScale9': '#7e22ce', 'cScale10': '#701a75', 'cScale11': '#581c87', 'cScaleLabel0': '#ffffff', 'cScaleLabel1': '#ffffff', 'cScaleLabel2': '#ffffff', 'cScaleLabel3': '#ffffff', 'cScaleLabel4': '#ffffff', 'cScaleLabel5': '#ffffff', 'cScaleLabel6': '#ffffff', 'cScaleLabel7': '#ffffff', 'cScaleLabel8': '#ffffff', 'cScaleLabel9': '#ffffff', 'cScaleLabel10': '#ffffff', 'cScaleLabel11': '#ffffff'}}}%%
 mindmap
   root((15 Exam Practices))
     General Management
@@ -201,6 +209,9 @@ mindmap
     Technical Management
       Deployment Management
 ```
+
+<figcaption>Mind map of the 15 exam practices grouped into general, service and technical management.</figcaption>
+</figure>
 
 ---
 

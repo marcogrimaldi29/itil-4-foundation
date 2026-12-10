@@ -54,6 +54,8 @@ Three elements to remember:
 
 These two together define whether a service is fit for purpose and fit for use:
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart LR
     U["🔧 Utility\n'Fit for Purpose'\nWhat the service DOES\n(functionality)"]
@@ -62,6 +64,9 @@ flowchart LR
     U --> V
     W --> V
 ```
+
+<figcaption>Utility (fit for purpose) and warranty (fit for use) must both be present for a service to create value.</figcaption>
+</figure>
 
 > **Utility** is the functionality offered by a product or service to meet a particular need — *fit for purpose*.
 
@@ -85,6 +90,8 @@ flowchart LR
 
 ITIL 4 shifts from "value delivery" (provider → customer) to **value co-creation** — both parties contribute.
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart LR
     SP["Service Provider\n(capabilities, resources)"]
@@ -94,6 +101,9 @@ flowchart LR
     SC -- "participates in" --> V
     SP <-.->|service relationship| SC
 ```
+
+<figcaption>The service provider facilitates value and the service consumer participates in it, linked by a service relationship.</figcaption>
+</figure>
 
 ### Key Value Concepts
 
@@ -114,6 +124,8 @@ flowchart LR
 
 Service relationships exist between organisations in the roles of **service provider** and **service consumer**.
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart TD
     subgraph SR["Service Relationship"]
@@ -131,6 +143,9 @@ flowchart TD
     SP --> SPROV
     SC --> SCONS
 ```
+
+<figcaption>In a service relationship, the provider provides and the consumer consumes a service offering, supported by service provision, service consumption and service relationship management.</figcaption>
+</figure>
 
 ### The Four Service Relationship Concepts
 
@@ -155,7 +170,10 @@ flowchart TD
 
 ## Summary Diagram
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#4a044e', 'primaryTextColor': '#ffffff', 'cScale0': '#a21caf', 'cScale1': '#6b21a8', 'cScale2': '#86198f', 'cScale3': '#7e22ce', 'cScale4': '#701a75', 'cScale5': '#581c87', 'cScale6': '#a21caf', 'cScale7': '#6b21a8', 'cScale8': '#86198f', 'cScale9': '#7e22ce', 'cScale10': '#701a75', 'cScale11': '#581c87', 'cScaleLabel0': '#ffffff', 'cScaleLabel1': '#ffffff', 'cScaleLabel2': '#ffffff', 'cScaleLabel3': '#ffffff', 'cScaleLabel4': '#ffffff', 'cScaleLabel5': '#ffffff', 'cScaleLabel6': '#ffffff', 'cScaleLabel7': '#ffffff', 'cScaleLabel8': '#ffffff', 'cScaleLabel9': '#ffffff', 'cScaleLabel10': '#ffffff', 'cScaleLabel11': '#ffffff'}}}%%
 mindmap
   root((Key Concepts))
     Service Management
@@ -180,6 +198,9 @@ mindmap
       Service Consumption
       Service Relationship Mgmt
 ```
+
+<figcaption>Mind map of the key concepts: service management, service, stakeholders, value creation and service relationships.</figcaption>
+</figure>
 
 ---
 

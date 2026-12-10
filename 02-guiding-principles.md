@@ -31,7 +31,10 @@ The guiding principles carry **6 exam marks** — the second-highest single topi
 
 ## Overview: The 7 Principles
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#4a044e', 'primaryTextColor': '#ffffff', 'cScale0': '#a21caf', 'cScale1': '#6b21a8', 'cScale2': '#86198f', 'cScale3': '#7e22ce', 'cScale4': '#701a75', 'cScale5': '#581c87', 'cScale6': '#a21caf', 'cScale7': '#6b21a8', 'cScale8': '#86198f', 'cScale9': '#7e22ce', 'cScale10': '#701a75', 'cScale11': '#581c87', 'cScaleLabel0': '#ffffff', 'cScaleLabel1': '#ffffff', 'cScaleLabel2': '#ffffff', 'cScaleLabel3': '#ffffff', 'cScaleLabel4': '#ffffff', 'cScaleLabel5': '#ffffff', 'cScaleLabel6': '#ffffff', 'cScaleLabel7': '#ffffff', 'cScaleLabel8': '#ffffff', 'cScaleLabel9': '#ffffff', 'cScaleLabel10': '#ffffff', 'cScaleLabel11': '#ffffff'}}}%%
 mindmap
   root((7 Guiding Principles))
     1 Focus on Value
@@ -64,6 +67,9 @@ mindmap
       Use technology appropriately
 ```
 
+<figcaption>Mind map of the 7 guiding principles, each with the questions and actions that put it into practice.</figcaption>
+</figure>
+
 ---
 
 ## Principle 1: Focus on Value
@@ -89,12 +95,17 @@ mindmap
 
 **Do not start from scratch unless absolutely necessary. Assess what exists — services, processes, people, tools — and decide what can be reused or built upon.**
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart LR
     A["🔍 Observe current state\ndirectly and objectively"] --> B["📊 Assess what is working\nand what is not"]
     B --> C["♻ Reuse and\nimprove what works"]
     C --> D["🗑 Remove or\nreplace what does not"]
 ```
+
+<figcaption>Start where you are: observe the current state, assess what works, reuse and improve it, and remove or replace what doesn't.</figcaption>
+</figure>
 
 > ⚠ **Exam Caveat:** "Start where you are" does not mean "never change anything." It means: **measure and understand first** before deciding what to keep or discard. The principle guards against the common mistake of discarding existing value in pursuit of a "clean slate."
 
@@ -109,6 +120,8 @@ flowchart LR
 
 **Do not attempt to do everything at once. Organise work into smaller, manageable iterations. Seek and incorporate feedback at every step.**
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart LR
     P["📋 Plan\nsmall iteration"] --> D["🏗 Deliver\niteration"]
@@ -116,6 +129,9 @@ flowchart LR
     F --> R["🔄 Review and\nadjust"]
     R --> P
 ```
+
+<figcaption>Progress iteratively: plan a small iteration, deliver it, gather feedback, review and adjust, then plan the next one.</figcaption>
+</figure>
 
 | Concept | Meaning |
 |---------|---------|
@@ -156,6 +172,8 @@ The principle has two distinct parts:
 
 **No service or element works in isolation. All four dimensions of service management must be considered. All activities, practices, and services should be integrated and coordinated.**
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart TD
     subgraph Service["A service or practice..."]
@@ -167,6 +185,9 @@ flowchart TD
     C["Consider ALL dimensions\n+ ALL relationships\n+ ALL flows"]
     P1 & P2 & P3 & P4 --> C
 ```
+
+<figcaption>Think holistically: a service or practice draws on all four dimensions, so consider every dimension, relationship and flow.</figcaption>
+</figure>
 
 > ⚠ **Exam Caveat:** "Holistic" does not mean "do everything." It means understanding how each part of the system relates to the whole — and not optimising one element at the expense of another. A change that improves the technology dimension but ignores people and processes is not holistic.
 
@@ -200,6 +221,8 @@ flowchart TD
 
 **Maximise the value of work carried out by human and technical resources. Automate what can be automated — but only after the process has been optimised.**
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart LR
     O1["🔍 Understand\ncurrent state"]
@@ -209,6 +232,9 @@ flowchart LR
     O5["📊 Monitor\nand improve"]
     O1 --> O2 --> O3 --> O4 --> O5 --> O1
 ```
+
+<figcaption>Optimize and automate: understand the current state, eliminate waste, standardise and simplify, automate standard tasks, then monitor and improve.</figcaption>
+</figure>
 
 | Stage | What happens |
 |-------|-------------|
@@ -229,6 +255,8 @@ flowchart LR
 
 The 7 principles are **not a sequential checklist** — they interact and reinforce each other at all times.
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart LR
     V["Focus on Value"]
@@ -246,6 +274,9 @@ flowchart LR
     S <--> V
     H <--> C
 ```
+
+<figcaption>How the principles reinforce each other, such as focus on value with progress iteratively and think holistically with keep it simple.</figcaption>
+</figure>
 
 > ⚠ **Exam Trap:** No single principle takes priority over others. The exam may present a scenario and ask which principle is **most relevant** — choose based on the *specific challenge described* (e.g. silos → Collaborate; starting a new initiative → Start Where You Are; too many approval steps → Keep it Simple).
 

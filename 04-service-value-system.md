@@ -33,6 +33,8 @@ The SVS carries **1 direct exam mark**, but it is the structural framework that 
 
 The **ITIL Service Value System** describes how an organisation's components and activities work together to enable value creation for all stakeholders.
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart TD
     OPP["📥 Opportunity / Demand\n(trigger for activity)"]
@@ -56,6 +58,9 @@ flowchart TD
     CI -.->|improves| PRAC
     PRAC -.->|support| SVC
 ```
+
+<figcaption>The service value system turns opportunity and demand into value through guiding principles, governance, the service value chain, practices and continual improvement.</figcaption>
+</figure>
 
 ---
 
@@ -113,6 +118,8 @@ A key purpose of the SVS design is to enable **organisational agility** — the 
 
 ## How the SVS Relates to Other ITIL 4 Concepts
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart LR
     subgraph Context["Four Dimensions + PESTLE"]
@@ -125,6 +132,9 @@ flowchart LR
     SV --> |"is supported by"| PRAC["34 Practices"]
     SV --> |"is continuously improved by"| CI["Continual Improvement"]
 ```
+
+<figcaption>How the SVS relates to other ITIL 4 concepts: it produces value and is guided, directed, operated, supported and improved by its components.</figcaption>
+</figure>
 
 ---
 

@@ -33,6 +33,8 @@ The four dimensions carry **2 exam marks**. Questions typically test whether you
 
 Every product, service, and practice in ITIL 4 must be considered from **all four dimensions**. Think of them as four lenses applied to every decision.
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart TD
     subgraph EXT["🌍 External Factors (PESTLE)"]
@@ -54,6 +56,9 @@ flowchart TD
 
     EXT -->|constrain & shape| FOUR
 ```
+
+<figcaption>The four dimensions surround every service, product and practice, inside the external PESTLE factors.</figcaption>
+</figure>
 
 ---
 
@@ -112,10 +117,15 @@ flowchart TD
 
 **The sourcing spectrum:**
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart LR
     I["🏢 Insource\n(all in-house)"] --> H["🔄 Hybrid\n(mixed)"] --> O["🌐 Outsource\n(all external)"]
 ```
+
+<figcaption>The sourcing spectrum runs from insourcing everything, through a hybrid model, to outsourcing everything.</figcaption>
+</figure>
 
 **Questions this dimension asks:**
 - Which activities should be done in-house vs outsourced?
@@ -138,6 +148,8 @@ flowchart LR
 | **Activity** | A step or task within a process |
 | **Workflow** | The specific sequence in which activities are performed |
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart LR
     I["📥 Input\n(trigger or demand)"]
@@ -151,6 +163,9 @@ flowchart LR
         A3
     end
 ```
+
+<figcaption>A value stream turns an input, such as a trigger or demand, into an output through a sequence of activities.</figcaption>
+</figure>
 
 **Questions this dimension asks:**
 - What are the steps required to fulfil a request or resolve an issue?

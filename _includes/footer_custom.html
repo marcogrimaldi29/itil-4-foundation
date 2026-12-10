@@ -1,7 +1,8 @@
 {%- comment -%}
   Overrides the theme's footer_custom.html, which only renders
   site.footer_content. That paragraph is kept at the end, below the support
-  callout and the report-an-issue banner.
+  callout and the report-an-issue banner, followed by the theme credit that
+  the sidebar used to show (see nav_footer_custom.html).
 {%- endcomment -%}
 <div class="star-cta">
   <p>⭐ <strong>Found these notes helpful?</strong> Starring the repo on GitHub helps other ITIL 4 Foundation candidates find them, or connect with me on LinkedIn.</p>
@@ -12,5 +13,6 @@
 </div>
 <div class="issue-note">🐞 <strong>Spotted a mistake?</strong> PeopleCert updates the ITIL 4 syllabus and exam from time to time, so if something here is wrong or out of date, please <a href="https://github.com/marcogrimaldi29/itil-4-foundation/issues" target="_blank" rel="noopener">report an issue on GitHub</a>.</div>
 {%- if site.footer_content -%}
-  <p class="text-small text-grey-dk-100 mb-0">{{ site.footer_content }}</p>
+  <p class="text-small site-footer-note mb-0">{{ site.footer_content }}</p>
 {%- endif -%}
+<p class="text-small site-footer-note mt-2 mb-0">This site uses <a href="https://github.com/just-the-docs/just-the-docs">Just the Docs</a>, a documentation theme for Jekyll.</p>

@@ -110,6 +110,8 @@ ITIL 4 replaces "delivering value" with **co-creating value**. Both provider and
 
 ## Decision Tree: Which Practice?
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart TD
     START["🔔 Something has happened or been requested"]
@@ -139,9 +141,14 @@ flowchart TD
     SD -.->|"Entry point for"| INC & SR
 ```
 
+<figcaption>Decision tree for choosing the practice that fits a scenario, from restoring service to setting service targets.</figcaption>
+</figure>
+
 ---
 
 ## Decision Tree: Which Guiding Principle?
+
+<figure class="diagram" markdown="1">
 
 ```mermaid
 flowchart TD
@@ -164,6 +171,9 @@ flowchart TD
     Q1 -->|"Complex / overhead"| KS
     Q1 -->|"Automate / efficient"| OA
 ```
+
+<figcaption>Decision tree matching the key words in a scenario to the guiding principle it points to.</figcaption>
+</figure>
 
 ---
 

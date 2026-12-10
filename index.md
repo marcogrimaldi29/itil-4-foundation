@@ -44,8 +44,10 @@ mermaid: true
 
 ## 📊 Exam at a Glance
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'pieTitleTextSize': '15px', 'pieTitleTextColor': '#fae8ff', 'pieSectionTextSize': '13px', 'pieSectionTextColor': '#ffffff', 'pieLegendTextColor': '#fae8ff', 'pie1': '#e879f9', 'pie2': '#d946ef', 'pie3': '#c026d3', 'pie4': '#a21caf', 'pie5': '#86198f', 'pie6': '#701a75', 'pie7': '#4a044e'}}}%%
+%%{init: {'theme': 'base', 'themeVariables': {'pieTitleTextSize': '15px', 'pieTitleTextColor': '#fae8ff', 'pieSectionTextSize': '13px', 'pieSectionTextColor': '#ffffff', 'pieLegendTextColor': '#fae8ff', 'pieOpacity': '1', 'pie1': '#a21caf', 'pie2': '#6b21a8', 'pie3': '#86198f', 'pie4': '#7e22ce', 'pie5': '#701a75', 'pie6': '#581c87', 'pie7': '#4a044e'}}}%%
 pie showData title ITIL 4 Foundation — Marks by Learning Outcome (40 total)
     "LO7: 7 Practices In Depth" : 17
     "LO2: 7 Guiding Principles" : 6
@@ -55,6 +57,9 @@ pie showData title ITIL 4 Foundation — Marks by Learning Outcome (40 total)
     "LO5: Service Value Chain" : 2
     "LO4: SVS Overview" : 1
 ```
+
+<figcaption>Pie chart of the 40 exam marks by learning outcome: LO7 17, LO6 7, LO2 6, LO1 5, LO3 2, LO5 2 and LO4 1.</figcaption>
+</figure>
 
 | Fact | Detail |
 |------|--------|
@@ -91,6 +96,8 @@ pie showData title ITIL 4 Foundation — Marks by Learning Outcome (40 total)
 
 ITIL 4 Foundation is the **entry-level qualification** in the ITIL 4 certification scheme. It demonstrates understanding of the common language, key concepts, and how organisations can improve their work using the ITIL 4 guidance.
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart TD
     F["🎓 ITIL 4 Foundation\n(these notes)"]
@@ -103,6 +110,9 @@ flowchart TD
     SL --> M
     style F fill:#220826,stroke:#e879f9,color:#fae8ff
 ```
+
+<figcaption>ITIL 4 Foundation leads to Managing Professional and Strategic Leader, and both lead to ITIL 4 Master.</figcaption>
+</figure>
 
 PeopleCert also recognises ITIL 4 qualifications as prerequisites for the higher-level ITIL (Version 5) certifications, as its [ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) explains.
 
