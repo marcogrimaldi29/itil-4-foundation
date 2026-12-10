@@ -31,6 +31,8 @@ The SVC carries **2 exam marks**. You need to describe the purpose of each of th
 
 ## The Six Activities
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart LR
     D["📥 Demand /\nOpportunity"]
@@ -55,6 +57,9 @@ flowchart LR
     OB --> VAL
     EN --> VAL
 ```
+
+<figcaption>Demand enters the service value chain through Plan, Engage and Improve, and its six activities combine to deliver value.</figcaption>
+</figure>
 
 > ⚠ **Exam Caveat:** The SVC activities are **not sequential** — they are interconnected and can be combined in many different ways to form **value streams** that match specific scenarios. There is no single fixed order.
 
@@ -170,8 +175,10 @@ flowchart LR
 
 A **value stream** is a specific combination of SVC activities tailored to a particular scenario. Different scenarios produce different value streams.
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
-%%{init: {'theme': 'base', 'themeVariables': { 'primaryTextColor': '#000', 'primaryBorderColor': '#000', 'gridLineStartPadding': '200', 'fontSize': '14px', 'fontFamily': 'Arial'}, 'gantt': {'numberSectionStyles': 4}}}%%
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryTextColor': '#000', 'textColor': '#fae8ff', 'titleColor': '#fae8ff', 'taskTextColor': '#000000', 'taskTextDarkColor': '#000000', 'taskTextLightColor': '#000000', 'taskTextOutsideColor': '#fae8ff', 'primaryBorderColor': '#000', 'gridLineStartPadding': '200', 'fontSize': '14px', 'fontFamily': 'Arial'}, 'gantt': {'numberSectionStyles': 4}}}%%
 gantt
     title SVC Value Streams — Activity Combinations
     dateFormat X
@@ -195,6 +202,9 @@ gantt
     Obtain/Build     :c2, 1, 2
     Deliver & Supp   :c3, 2, 3
 ```
+
+<figcaption>Timeline of three value streams, new service, incident and service request, showing which value chain activities each one combines.</figcaption>
+</figure>
 
 > ⚠ **Exam Caveat:** The Gantt above shows how the same six activities combine differently for different scenarios. The exam may show a scenario (e.g. "a user reports a service outage") and ask which SVC activities are most involved. For an incident: primarily **Engage** and **Deliver & Support**; for a new service: primarily **Plan**, **Design & Transition**, **Obtain/Build**.
 

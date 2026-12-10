@@ -38,6 +38,8 @@ Learning Outcome 7 carries **17 exam marks** — more than any other single topi
 
 The model provides a structured approach to implementing improvements of any size. It has **7 steps**:
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart TD
     S1["1⃣ What is the vision?\nBusiness vision, mission, goals, objectives"]
@@ -51,6 +53,9 @@ flowchart TD
     S1 --> S2 --> S3 --> S4 --> S5 --> S6 --> S7
     S7 -->|"Loop back — never ends"| S1
 ```
+
+<figcaption>The 7 steps of the continual improvement model, from "What is the vision?" to "How do we keep the momentum going?", looping back to the start.</figcaption>
+</figure>
 
 | Step | Key Question | What happens |
 |------|-------------|--------------|
@@ -69,7 +74,10 @@ flowchart TD
 ### Where CI Applies
 CI is embedded throughout the SVS — not limited to a dedicated practice or team:
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#4a044e', 'primaryTextColor': '#ffffff', 'cScale0': '#a21caf', 'cScale1': '#6b21a8', 'cScale2': '#86198f', 'cScale3': '#7e22ce', 'cScale4': '#701a75', 'cScale5': '#581c87', 'cScale6': '#a21caf', 'cScale7': '#6b21a8', 'cScale8': '#86198f', 'cScale9': '#7e22ce', 'cScale10': '#701a75', 'cScale11': '#581c87', 'cScaleLabel0': '#ffffff', 'cScaleLabel1': '#ffffff', 'cScaleLabel2': '#ffffff', 'cScaleLabel3': '#ffffff', 'cScaleLabel4': '#ffffff', 'cScaleLabel5': '#ffffff', 'cScaleLabel6': '#ffffff', 'cScaleLabel7': '#ffffff', 'cScaleLabel8': '#ffffff', 'cScaleLabel9': '#ffffff', 'cScaleLabel10': '#ffffff', 'cScaleLabel11': '#ffffff'}}}%%
 mindmap
   root((Continual Improvement))
     Services
@@ -86,6 +94,9 @@ mindmap
       Culture
 ```
 
+<figcaption>Mind map of where continual improvement applies: services, practices, the SVS and people.</figcaption>
+</figure>
+
 ---
 
 ## Change Enablement (from the Service Management Practices)
@@ -100,6 +111,8 @@ mindmap
 | **Standard** | Pre-authorised, low risk, well understood, documented procedure | Pre-approved (no CAB needed) |
 | **Normal** | Must follow the full change process — risk assessment, approval, scheduling | Change authority (CAB or delegate) |
 | **Emergency** | Must be implemented quickly to resolve a critical situation | Emergency CAB or delegated authority |
+
+<figure class="diagram" markdown="1">
 
 ```mermaid
 flowchart TD
@@ -116,6 +129,9 @@ flowchart TD
     Q2 -->|No| NOR
     Q2 -->|Yes| EMG
 ```
+
+<figcaption>Choosing a change type: pre-authorised changes are standard, urgent ones are emergency and all others are normal.</figcaption>
+</figure>
 
 ### Key Definitions
 
@@ -148,6 +164,8 @@ flowchart TD
 
 ### Incident Management Process
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart LR
     I["🔔 Incident\nidentified"]
@@ -165,18 +183,21 @@ flowchart LR
     INV --> RES --> CLO
 ```
 
+<figcaption>Incident management flow: identify, log and categorise, prioritise, handle major incidents separately, investigate, resolve and close.</figcaption>
+</figure>
+
 ### Priority Matrix
 
 Priority is determined by combining **Impact** (how much damage) and **Urgency** (how quickly it needs resolving):
 
-| | High Urgency | Low Urgency |
+| <span class="sr-only">Impact</span> | High Urgency | Low Urgency |
 |---|-------------|------------|
 | **High Impact** | 🔴 Critical (P1) | 🟠 High (P2) |
 | **Low Impact** | 🟡 Medium (P3) | 🟢 Low (P4) |
 
 ### Incident vs Problem
 
-| | Incident | Problem |
+| <span class="sr-only">Aspect</span> | Incident | Problem |
 |--|---------|---------|
 | **Goal** | Restore service ASAP | Find and fix the root cause |
 | **Focus** | Speed | Understanding |
@@ -193,6 +214,8 @@ Priority is determined by combining **Impact** (how much damage) and **Urgency**
 **Purpose:** To reduce the likelihood and impact of incidents by identifying actual and potential causes of incidents, and managing workarounds and known errors.
 
 ### Three Phases of Problem Management
+
+<figure class="diagram" markdown="1">
 
 ```mermaid
 flowchart LR
@@ -213,6 +236,9 @@ flowchart LR
     A --> B --> C
 ```
 
+<figcaption>The three phases of problem management: problem identification, problem control and error control.</figcaption>
+</figure>
+
 ### Key Definitions
 
 | Term | Definition |
@@ -225,6 +251,8 @@ flowchart LR
 
 ### Problem Management Terminology Chain
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart LR
     INC["Multiple similar\nIncidents"]
@@ -235,6 +263,9 @@ flowchart LR
     PROB -->|"analysis produces"| KE
     KE -->|"change resolves"| FIX
 ```
+
+<figcaption>Similar incidents trigger a problem, analysis turns it into a known error, and a change resolves it with a permanent fix.</figcaption>
+</figure>
 
 > ⚠ **Exam Trap — Known Error ≠ Incident:** A known error is a *problem* that has been understood. It is **not** an incident record — it lives in the problem management space, not incident management. The known error record contains the workaround to help resolve future incidents faster.
 
@@ -264,6 +295,8 @@ Service requests are **not incidents** — they are expected, planned, and pre-d
 | Access request | Access denied unexpectedly |
 | Information request | Data missing from system |
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart LR
     REQ["📩 User submits\nservice request"]
@@ -277,6 +310,9 @@ flowchart LR
     Q1 -->|Yes| CAT --> FUL --> CLO
     Q1 -->|No| INC
 ```
+
+<figcaption>Service request flow: pre-defined requests are found in the catalogue, fulfilled and closed; anything else is raised as an incident or problem.</figcaption>
+</figure>
 
 > ⚠ **Exam Trap — Service Request vs Incident:** An incident is **unplanned**; a service request is **planned and expected**. If a user's email is broken, that is an incident. If a user wants a new email distribution list, that is a service request. The distinction drives which practice handles it.
 
@@ -300,6 +336,8 @@ flowchart LR
 
 ### Service Desk Delivery Models
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart TD
     subgraph Models["Service Desk Delivery Models"]
@@ -309,6 +347,9 @@ flowchart TD
         FU["🤖 Follow the Sun\n24/7 coverage via\nglobal distributed desks"]
     end
 ```
+
+<figcaption>The four service desk delivery models: local, centralised, virtual and follow the sun.</figcaption>
+</figure>
 
 ### Service Desk vs Other Practices
 
@@ -338,6 +379,8 @@ flowchart TD
 | **OLA (Operational Level Agreement)** | Agreement between the service provider and an internal team supporting delivery of the SLA |
 | **UC (Underpinning Contract)** | External contract between the service provider and a supplier — supports delivery of the SLA |
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 flowchart TD
     CUST["👤 Customer"]
@@ -349,6 +392,9 @@ flowchart TD
     SP <-->|"OLA\n(internal support agreement)"| IT
     SP <-->|"Underpinning Contract\n(supplier agreement)"| SUP
 ```
+
+<figcaption>The service provider agrees an SLA with the customer, OLAs with internal teams and underpinning contracts with external suppliers.</figcaption>
+</figure>
 
 ### What SLM Activities Include
 
@@ -371,8 +417,10 @@ flowchart TD
 
 ### Metrics That Matter in SLM
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
-%%{init: {'theme': 'base', 'themeVariables': { 'primaryTextColor': '#000', 'primaryBorderColor': '#000', 'gridLineStartPadding': '200', 'fontSize': '14px', 'fontFamily': 'Arial'}, 'gantt': {'numberSectionStyles': 4}}}%%
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryTextColor': '#000', 'textColor': '#fae8ff', 'titleColor': '#fae8ff', 'taskTextColor': '#000000', 'taskTextDarkColor': '#000000', 'taskTextLightColor': '#000000', 'taskTextOutsideColor': '#fae8ff', 'primaryBorderColor': '#000', 'gridLineStartPadding': '200', 'fontSize': '14px', 'fontFamily': 'Arial'}, 'gantt': {'numberSectionStyles': 4}}}%%
 gantt
     title SLA Performance Dashboard (March 2026)
     dateFormat YYYY-MM-DD
@@ -387,6 +435,9 @@ gantt
     Incidents within SLA   :done, 2026-03-01, 2026-03-25
     SLA breaches           :crit, 2026-03-26, 2d
 ```
+
+<figcaption>Example SLA dashboard for March 2026, showing availability with planned maintenance and an outage, and incident response with a late-month breach.</figcaption>
+</figure>
 
 > The Gantt above illustrates how SLM would visually track availability and response time targets against actuals across a reporting period. Breaches (red) are escalated and discussed in the service review.
 

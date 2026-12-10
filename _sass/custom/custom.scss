@@ -127,6 +127,73 @@ body .support-actions a.support-star:hover { border-color: #e879f9; color: #fae8
 body .support-actions a.support-linkedin       { background: #0a66c2; border-color: #0a66c2; color: #ffffff; }
 body .support-actions a.support-linkedin:hover { background: #1275d1; border-color: #1275d1; color: #ffffff; }
 
+// ── Section 9: Accessibility (WCAG 2.2 AA contrast and focus) ─────────
+// Ratios measured against the dark theme's real backgrounds; see
+// .github/ACCESSIBILITY.md for the latest check.
+
+// Search results: the theme's default blues fall to 1.92–3.72:1 on the
+// results panel. Orchid gives 5.49:1 there and 6.66:1 on the selected result.
+body .search-result-doc-title,
+body .search-result-section,
+body .search-result-highlight {
+  color: #e879f9;
+}
+
+// The theme dims the page title above a section result with opacity, which
+// drops it to 2.44:1. A muted grey at full opacity keeps it secondary.
+body .search-result-doc.search-result-doc-parent {
+  opacity: 1;
+}
+
+body .search-result-doc-parent .search-result-doc-title {
+  color: #b3aeb8;
+}
+
+// "Start Studying" button: white text on darker orchid stops (6.32–8.24:1).
+// Section 4 would otherwise turn its text orchid on the theme's blue gradient.
+body .main-content a.btn-primary,
+body .main-content a.btn-primary:hover,
+body .main-content a.btn-primary:focus {
+  color:            #ffffff;
+  background-color: #86198f;
+  background-image: linear-gradient(#a21caf, #86198f);
+  box-shadow:       none;
+}
+
+body .main-content a.btn-primary:hover {
+  background-image: linear-gradient(#86198f, #701a75);
+  text-decoration:  none;
+}
+
+// Footer disclaimer and theme credit (6.91:1). The credit used to sit in the
+// sidebar, see _includes/nav_footer_custom.html.
+body .site-footer-note { color: #b3aeb8; }
+
+// Tables that scroll sideways take keyboard focus (see _includes/a11y.html).
+body .table-wrapper[tabindex]:focus-visible {
+  outline:        2px solid #e879f9;
+  outline-offset: 2px;
+}
+
+// Gantt task labels that don't fit their bar are drawn beside it, on the
+// dark page, but Mermaid colours "done" and "crit" labels dark with an
+// ID-scoped !important rule. :not(#_) adds ID weight so this rule wins
+// (#fae8ff gives 12.91:1 on the page and 6.73:1 on section bands).
+body .main-content code.language-mermaid svg text.taskTextOutsideRight:not(#_),
+body .main-content code.language-mermaid svg text.taskTextOutsideLeft:not(#_) {
+  fill: #fae8ff !important;
+}
+
+// Diagram figures and their captions.
+body .main-content figure.diagram { margin: 1.5rem 0; }
+
+body .main-content figure.diagram figcaption {
+  margin-top: 0.5rem;
+  font-size:  0.875rem;
+  color:      #d6d0da;
+  text-align: center;
+}
+
 // ══════════════════════════════════════════════════════════════════════
 // STRUCTURAL RULES — identical across all repos
 // ══════════════════════════════════════════════════════════════════════

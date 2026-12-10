@@ -1,0 +1,99 @@
+{%- comment -%}
+  Small accessibility helpers, included from head_custom.html.
+
+  1. Diagrams: each Mermaid diagram sits in <figure class="diagram"> with a
+     <figcaption>. Once Mermaid has drawn the SVG, the SVG is named after
+     that caption (role="img" + aria-labelledby).
+  2. Tables: Just the Docs wraps tables in .table-wrapper, which scrolls
+     sideways on narrow screens. A wrapper that actually scrolls becomes a
+     focusable, labelled region, so keyboard users can scroll it.
+  3. Task lists: the read-only checkboxes in "- [ ]" lists get their list
+     item's text as their name.
+{%- endcomment -%}
+<script>
+(function () {
+  var counter = 0;
+
+  function nameDiagram(code) {
+    var svg = code.querySelector("svg");
+    var figure = code.closest("figure.diagram");
+    if (!svg || !figure) return;
+    var caption = figure.querySelector("figcaption");
+    if (!caption) return;
+    if (!caption.id) caption.id = "diagram-caption-" + (++counter);
+    // Mermaid sets its own role after drawing, so only write when it differs
+    // (this also keeps the observer below from looping).
+    if (svg.getAttribute("role") !== "img") svg.setAttribute("role", "img");
+    if (svg.getAttribute("aria-labelledby") !== caption.id) {
+      svg.setAttribute("aria-labelledby", caption.id);
+    }
+    if (svg.hasAttribute("aria-roledescription")) svg.removeAttribute("aria-roledescription");
+  }
+
+  function watchDiagrams() {
+    document.querySelectorAll("code.language-mermaid").forEach(function (code) {
+      nameDiagram(code);
+      new MutationObserver(function () { nameDiagram(code); }).observe(code, {
+        childList: true,
+        subtree: true,
+        attributes: true,
+        attributeFilter: ["role", "aria-labelledby", "aria-roledescription"]
+      });
+    });
+  }
+
+  function headingBefore(el) {
+    var node = el;
+    while (node) {
+      var prev = node.previousElementSibling;
+      while (prev) {
+        if (/^H[1-6]$/.test(prev.tagName)) return prev.textContent.trim();
+        prev = prev.previousElementSibling;
+      }
+      node = node.parentElement;
+    }
+    return "";
+  }
+
+  function labelTables() {
+    document.querySelectorAll(".main-content .table-wrapper").forEach(function (wrap) {
+      if (wrap.scrollWidth > wrap.clientWidth + 1) {
+        var heading = headingBefore(wrap);
+        wrap.setAttribute("tabindex", "0");
+        wrap.setAttribute("role", "region");
+        wrap.setAttribute("aria-label", heading ? "Table: " + heading : "Table");
+      } else if (wrap.getAttribute("role") === "region") {
+        wrap.removeAttribute("tabindex");
+        wrap.removeAttribute("role");
+        wrap.removeAttribute("aria-label");
+      }
+    });
+  }
+
+  function labelCheckboxes() {
+    document.querySelectorAll(".task-list-item-checkbox").forEach(function (box) {
+      var item = box.closest("li");
+      if (item && !box.hasAttribute("aria-label")) {
+        box.setAttribute("aria-label", item.textContent.trim());
+      }
+    });
+  }
+
+  function init() {
+    watchDiagrams();
+    labelTables();
+    labelCheckboxes();
+    var timer;
+    window.addEventListener("resize", function () {
+      clearTimeout(timer);
+      timer = setTimeout(labelTables, 150);
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+</script>

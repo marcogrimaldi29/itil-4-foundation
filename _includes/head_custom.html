@@ -37,12 +37,10 @@
   }
 
   /* ── Tables ─────────────────────────────────────────── */
-  /* Make all tables scroll horizontally on small screens  */
+  /* Just the Docs wraps every table in .table-wrapper, which scrolls
+     sideways on small screens. The table itself stays display: table so
+     screen readers keep its table semantics.                        */
   .main-content table {
-    display:   block;
-    width:     100%;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
     border-collapse: collapse;
     font-size: 0.875rem;
   }
@@ -71,20 +69,6 @@
   .main-content table tbody tr:hover {
     /* --repo-hover-bg defined per-repo in _sass/custom/custom.scss */
     background: var(--repo-hover-bg, rgba(26, 115, 232, 0.08));
-  }
-
-  /* ── Mermaid diagrams ────────────────────────────────── */
-  .main-content .mermaid {
-    margin:        1.5rem auto;
-    padding:       1rem;
-    background:    rgba(30, 30, 30, 0.5);
-    border:        1px solid rgba(255,255,255,0.08);
-    border-radius: 8px;
-    overflow-x:    auto;
-    text-align:    center;
-  }  /* Ensure diagram text (e.g. pie labels/title) is white for dark background */
-  .main-content .mermaid svg text {
-    fill: #fff !important;
   }
 
   /* ── Code blocks ─────────────────────────────────────── */
@@ -255,6 +239,9 @@
   }
 })();
 </script>
+
+<!-- ── Accessibility helpers (diagram names, table regions) ── -->
+{% include a11y.html %}
 
 <!-- Related to Umami -->
 <!-- Umami Analytics - GDPR-friendly / cookieless configuration --> 
