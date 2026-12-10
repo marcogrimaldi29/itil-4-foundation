@@ -53,6 +53,7 @@ Every report fits one of the six types in the issue template:
 - **The text as the notes have it**, quoted, so it can be found even if the page has moved on
 - **An official source** for any content change, such as a page or section of the ITIL 4 Foundation book or a PeopleCert page. A report without one may take longer, because every change has to be checked before it goes in. A short reference is enough, so there's no need to copy long passages from the book
 - **For bugs and device issues:** the steps to reproduce it, what you expected and what happened instead, the device, operating system and browser, and a screenshot if it shows the problem
+- **For accessibility barriers:** start the title with "Accessibility:" and say what got in the way, plus any assistive technology you use. The [accessibility statement](https://github.com/marcogrimaldi29/itil-4-foundation/blob/main/.github/ACCESSIBILITY.md) has the details
 - **Your proposed wording**, if you have it. With pull requests turned off, this is the closest thing to suggesting an edit directly
 
 ## 🚫 Out of Scope
@@ -65,7 +66,7 @@ To keep the notes accurate and the issue tracker useful, please don't open issue
 - **Anything private.** Issues are public, so leave out your PeopleCert account details, exam voucher codes and anything about your employer's or clients' services, incidents or tools, including in screenshots.
 - **Unofficial sources.** Practice-test sites, exam dump sites and AI chat answers aren't accepted as the source for a content change.
 - **Promotion.** Links to courses, training providers, products or services, affiliate links and paid placements won't be added.
-- **Security vulnerabilities.** Please [report these privately](https://github.com/marcogrimaldi29/itil-4-foundation/security/advisories/new), as described in the [security policy](SECURITY.md), not in a public issue.
+- **Security vulnerabilities.** Please [report these privately](https://github.com/marcogrimaldi29/itil-4-foundation/security/advisories/new), as described in the [security policy](https://github.com/marcogrimaldi29/itil-4-foundation/blob/main/.github/SECURITY.md), not in a public issue.
 
 ## 🔄 What Happens Next
 
@@ -77,11 +78,11 @@ To keep the notes accurate and the issue tracker useful, please don't open issue
 
 ## 🤝 Code of Conduct
 
-By opening, commenting on or reacting to issues here, you agree to follow the [Code of Conduct](CODE_OF_CONDUCT.md). Comments that are abusive, spam or share live exam content may be hidden, edited or locked.
+By opening, commenting on or reacting to issues here, you agree to follow the [Code of Conduct](https://github.com/marcogrimaldi29/itil-4-foundation/blob/main/.github/CODE_OF_CONDUCT.md). Comments that are abusive, spam or share live exam content may be hidden, edited or locked.
 
 ## 🔒 Security
 
-Found a security problem with the site or this repo? Please don't report it in a public issue. Use [Report a vulnerability](https://github.com/marcogrimaldi29/itil-4-foundation/security/advisories/new) instead, so only you and I can see it. The [security policy](SECURITY.md) has the details.
+Found a security problem with the site or this repo? Please don't report it in a public issue. Use [Report a vulnerability](https://github.com/marcogrimaldi29/itil-4-foundation/security/advisories/new) instead, so only you and I can see it. The [security policy](https://github.com/marcogrimaldi29/itil-4-foundation/blob/main/.github/SECURITY.md) has the details.
 
 ---
 

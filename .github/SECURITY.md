@@ -41,7 +41,7 @@ If you can't use GitHub, send me a private message on [LinkedIn](https://www.lin
 - **A vulnerability in Jekyll, Just the Docs, Mermaid, Lunr or another dependency itself.** Report it to that project. If this repo uses an affected version, let me know as well.
 - **HTTP response headers set by GitHub Pages.** The repo can't change them.
 - **Automated scanner output** with no demonstrated impact on this site.
-- **Weak security advice in the notes**, such as a summary of the information security management practice that gets it wrong. That's a content issue, so it's welcome as a public issue — see the [contributing guide](CONTRIBUTING.md).
+- **Weak security advice in the notes**, such as a summary of the information security management practice that gets it wrong. That's a content issue, so it's welcome as a public issue — see the [contributing guide](https://github.com/marcogrimaldi29/itil-4-foundation/blob/main/.github/CONTRIBUTING.md).
 
 ## ⏱️ What to Expect
 
