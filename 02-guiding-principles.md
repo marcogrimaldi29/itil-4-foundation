@@ -13,6 +13,8 @@ mermaid: true
 **Recommendations that guide an organisation in all circumstances — regardless of changes in goals, strategies, type of work, or management structure**
 {: .fs-5 .fw-300 }
 
+[← Back to Home](/itil-4-foundation/){: .back-to-home }
+
 ---
 
 ## Table of Contents
@@ -293,7 +295,3 @@ flowchart LR
 | 5 | Think Holistically | End-to-end, all four dimensions | "Integration", "impact of change" |
 | 6 | Keep Simple & Practical | Remove unnecessary steps | "Too many approvals", "bureaucracy" |
 | 7 | Optimize & Automate | Improve first, then automate | "Automation", "waste", "efficiency" |
-
----
-
-[← 01 — Key Concepts](/itil-4-foundation/01-key-concepts/) | [03 — Four Dimensions →](/itil-4-foundation/03-four-dimensions/)

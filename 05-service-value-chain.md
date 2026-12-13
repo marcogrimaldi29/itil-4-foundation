@@ -13,6 +13,8 @@ mermaid: true
 **An operating model that outlines the key activities required to respond to demand and facilitate value realisation**
 {: .fs-5 .fw-300 }
 
+[← Back to Home](/itil-4-foundation/){: .back-to-home }
+
 ---
 
 ## Table of Contents
@@ -220,7 +222,3 @@ gantt
 | **Design & Transition** | New and changed services meet requirements | Change enablement, release management |
 | **Obtain / Build** | Components available when needed | Deployment management, IT asset management |
 | **Deliver & Support** | Live services operating and supported | Incident management, service request management |
-
----
-
-[← 04 — Service Value System](/itil-4-foundation/04-service-value-system/) | [06 — Practices Overview →](/itil-4-foundation/06-practices-overview/)

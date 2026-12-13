@@ -46,7 +46,9 @@ nav_external_links:
     url: https://marcogrimaldi29.com/study-notes/
 
 # ── Back to top button ───────────────────────────────────────────────
-back_to_top:      true
+# Off because _includes/back_to_top.html draws its own button after the
+# footer banners. The text below is still used for it.
+back_to_top:      false
 back_to_top_text: "Back to top ↑"
 
 

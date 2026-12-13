@@ -13,6 +13,8 @@ mermaid: true
 **The most heavily examined area of the ITIL 4 Foundation — 17 of 40 marks (42.5%)**
 {: .fs-5 .fw-300 }
 
+[← Back to Home](/itil-4-foundation/){: .back-to-home }
+
 ---
 
 ## Table of Contents
@@ -454,7 +456,3 @@ gantt
 | **Service Request Management** | Fulfil pre-defined user requests efficiently | Request ≠ incident; must be pre-defined |
 | **Service Desk** | Single point of contact — human, empathetic | Not a call centre; empathy matters |
 | **Service Level Management** | Agree, monitor, report, and review service level targets | SLA is a relationship, not just a document |
-
----
-
-[← 06 — Practices Overview](/itil-4-foundation/06-practices-overview/) | [08 — Exam Caveats & Cheatsheet →](/itil-4-foundation/08-exam-caveats-cheatsheet/)

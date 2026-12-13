@@ -13,6 +13,8 @@ mermaid: true
 **The model that shows how all components and activities of an organisation work together as a system to enable value creation**
 {: .fs-5 .fw-300 }
 
+[← Back to Home](/itil-4-foundation/){: .back-to-home }
+
 ---
 
 ## Table of Contents
@@ -135,7 +137,3 @@ flowchart LR
 
 <figcaption>How the SVS relates to other ITIL 4 concepts: it produces value and is guided, directed, operated, supported and improved by its components.</figcaption>
 </figure>
-
----
-
-[← 03 — Four Dimensions](/itil-4-foundation/03-four-dimensions/) | [05 — Service Value Chain →](/itil-4-foundation/05-service-value-chain/)
