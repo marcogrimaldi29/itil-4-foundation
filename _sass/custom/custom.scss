@@ -190,6 +190,60 @@ body .main-content a.back-to-home:hover {
   transform:       translateY(-1px);
 }
 
+// Previous / next page, rendered by _includes/page_nav.html at the top of the
+// footer in the Back to top style, side by side, stacking on narrow screens.
+// On the button the #e879f9 label is 7.5:1 and the #fae8ff title 16.0:1.
+body .main-content .page-nav {
+  display:   flex;
+  flex-wrap: wrap;
+  gap:       0.75rem;
+  margin:    0 0 0.75rem;
+}
+
+body .main-content a.page-nav-link {
+  display:         flex;
+  flex:            1 1 14rem;
+  flex-direction:  column;
+  justify-content: center;
+  gap:             0.125rem;
+  min-height:      3.25rem;
+  padding:         0.5rem 0.875rem;
+  background:      #220826;
+  border:          1px solid #431546;
+  border-radius:   0.4rem;
+  color:           #fae8ff;
+  text-decoration: none;
+  transition:      border-color 0.15s, transform 0.15s;
+}
+
+body .main-content a.page-nav-link:hover {
+  border-color:    #e879f9;
+  color:           #fae8ff;
+  text-decoration: none;
+  transform:       translateY(-1px);
+}
+
+body .main-content a.page-nav-next {
+  align-items: flex-end;
+  text-align:  right;
+}
+
+// On its own (the home page has no previous page), Next keeps to the right
+// half instead of stretching across.
+body .main-content a.page-nav-next:only-child {
+  flex:        0 1 calc(50% - 0.375rem);
+  min-width:   min(100%, 14rem);
+  margin-left: auto;
+}
+
+body .main-content .page-nav-label {
+  color:          #e879f9;
+  font-size:      0.8125rem;
+  font-weight:    600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
 // ── Section 10: Accessibility (WCAG 2.2 AA contrast and focus) ─────────
 // Ratios measured against the dark theme's real backgrounds; see
 // .github/ACCESSIBILITY.md for the latest check.
@@ -216,7 +270,8 @@ body .search-result-doc-parent .search-result-doc-title {
 // the same solid orchid outline as the scrollable tables below.
 body .main-content a.home-btn:focus-visible,
 body .main-content a.back-to-top:focus-visible,
-body .main-content a.back-to-home:focus-visible {
+body .main-content a.back-to-home:focus-visible,
+body .main-content a.page-nav-link:focus-visible {
   outline:        2px solid #e879f9;
   outline-offset: 2px;
 }

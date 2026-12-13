@@ -204,7 +204,3 @@ The four dimensions are not independent — they are all shaped and constrained 
 | **Information & Technology** | Data, CMDB, tools, applications, automation | "We need a tool for...", "data governance" |
 | **Partners & Suppliers** | Vendors, contracts, outsourcing, SLAs | "Our supplier...", "third-party provider" |
 | **Value Streams & Processes** | Workflow, steps, hand-offs, inputs/outputs | "The process is slow", "mapping the journey" |
-
----
-
-[← 02 — Guiding Principles](/itil-4-foundation/02-guiding-principles/) | [04 — Service Value System →](/itil-4-foundation/04-service-value-system/)

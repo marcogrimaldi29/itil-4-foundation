@@ -260,7 +260,3 @@ flowchart TD
 - [ ] Do you know all 15 practice purposes (one line each)?
 - [ ] Do you know all 7 key term definitions (IT asset, event, CI, change, incident, problem, known error)?
 - [ ] Do you know: 40 questions / 60 min / 26 to pass?
-
----
-
-[← 07 — Seven Practices](/itil-4-foundation/07-seven-practices/) | [Back to Home →](/itil-4-foundation/)

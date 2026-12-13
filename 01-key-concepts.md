@@ -203,7 +203,3 @@ mindmap
 
 <figcaption>Mind map of the key concepts: service management, service, stakeholders, value creation and service relationships.</figcaption>
 </figure>
-
----
-
-[← Back to Home](/itil-4-foundation/) | [02 — Guiding Principles →](/itil-4-foundation/02-guiding-principles/)

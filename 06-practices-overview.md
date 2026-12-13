@@ -214,7 +214,3 @@ mindmap
 
 <figcaption>Mind map of the 15 exam practices grouped into general, service and technical management.</figcaption>
 </figure>
-
----
-
-[← 05 — Service Value Chain](/itil-4-foundation/05-service-value-chain/) | [07 — Seven Practices In Depth →](/itil-4-foundation/07-seven-practices/)
