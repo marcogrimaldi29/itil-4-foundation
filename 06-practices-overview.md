@@ -13,6 +13,8 @@ mermaid: true
 **Purpose and key terms for the 15 exam-scoped practices — plus a full catalogue of all 34 ITIL 4 practices**
 {: .fs-5 .fw-300 }
 
+[← Back to Home](/itil-4-foundation/){: .back-to-home }
+
 ---
 
 ## Table of Contents

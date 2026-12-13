@@ -13,6 +13,8 @@ mermaid: true
 **An operating model that outlines the key activities required to respond to demand and facilitate value realisation**
 {: .fs-5 .fw-300 }
 
+[← Back to Home](/itil-4-foundation/){: .back-to-home }
+
 ---
 
 ## Table of Contents

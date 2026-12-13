@@ -15,8 +15,8 @@ mermaid: true
 
 [![marcogrimaldi29.com](https://img.shields.io/badge/Blog-marcogrimaldi29.com-blue?logo=rss)](https://marcogrimaldi29.com)
 
-[Start Studying →](/itil-4-foundation/01-key-concepts/){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
-[View on GitHub](https://github.com/marcogrimaldi29/itil-4-foundation){: .btn .fs-5 .mb-4 .mb-md-0 }
+[Start Studying →](/itil-4-foundation/01-key-concepts/){: .btn .home-btn .home-btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
+[View on GitHub](https://github.com/marcogrimaldi29/itil-4-foundation){: .btn .home-btn .fs-5 .mb-4 .mb-md-0 }
 
 > - 🎯 **Purpose:** Study notes covering the full ITIL 4 Foundation syllabus — aligned to the official PeopleCert/AXELOS candidate syllabus with exact question weights per topic.
 > - 📅 **Version:** 2026
@@ -102,16 +102,19 @@ ITIL 4 Foundation is the **entry-level qualification** in the ITIL 4 certificati
 flowchart TD
     F["🎓 ITIL 4 Foundation\n(these notes)"]
     MP["📘 ITIL 4 Managing Professional\n4 modules"]
+    PM["📙 ITIL 4 Practice Manager"]
     SL["📗 ITIL 4 Strategic Leader\n2 modules"]
     M["🏆 ITIL 4 Master"]
     F --> MP
+    F --> PM
     F --> SL
     MP --> M
+    PM --> M
     SL --> M
     style F fill:#220826,stroke:#e879f9,color:#fae8ff
 ```
 
-<figcaption>ITIL 4 Foundation leads to Managing Professional and Strategic Leader, and both lead to ITIL 4 Master.</figcaption>
+<figcaption>ITIL 4 Foundation leads to Managing Professional, Practice Manager and Strategic Leader, and all three lead to ITIL 4 Master.</figcaption>
 </figure>
 
 PeopleCert also recognises ITIL 4 qualifications as prerequisites for the higher-level ITIL (Version 5) certifications, as its [ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) explains.
@@ -138,6 +141,6 @@ This site uses [Umami](https://umami.is/) for privacy-friendly analytics.
 
 The [Just the Docs](https://github.com/just-the-docs/just-the-docs) theme is used for a clean, documentation-style layout. Licensed under [MIT](https://opensource.org/license/MIT).
 
-Created with the help of AI. Model used: [Claude Sonnet 4.6](https://www.anthropic.com/news/claude-sonnet-4-6). The content has been reviewed and edited by the author for accuracy and clarity, but may contain errors. Always verify against the latest [PeopleCert documentation](https://www.peoplecert.org/).
+Created with the help of AI. Models used: several versions of [Claude Sonnet](https://www.anthropic.com/claude/sonnet) and [Claude Opus](https://www.anthropic.com/claude/opus). The content has been reviewed and edited by the author for accuracy and clarity, but may contain errors. Always verify against the latest [PeopleCert documentation](https://www.peoplecert.org/).
 
 ---
